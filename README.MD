@@ -60,12 +60,3 @@ streamlit run app/app.py
 
 Linear Regression
 
-## Project Team
-
-- Ayush Raj
-- Vikramaditya
-- Rupam Dixit
-
-## Faculty Guide
-
-Dr. Nidhi Tyagi
